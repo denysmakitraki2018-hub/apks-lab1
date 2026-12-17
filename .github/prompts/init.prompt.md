@@ -1,5 +1,5 @@
 ---
-name: init
+name: lab1-init
 description: Послідовно виконує повне початкове налаштування через п'ять команд.
 agent: build-engineer
 argument-hint: "Корінь проєкту (за замовчуванням: поточний каталог)"
